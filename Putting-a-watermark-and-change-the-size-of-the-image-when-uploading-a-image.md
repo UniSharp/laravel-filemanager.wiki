@@ -1,5 +1,3 @@
----
-
 Thanks @LusenkoSasha, pasted from #342.
 
 ---
