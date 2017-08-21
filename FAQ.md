@@ -14,3 +14,6 @@
 
 * Can't upload large files
   > Modify `memory_limit` and `upload_max_filesize` directives in your `php.ini`.
+
+* Method request() not work
+  > Use [laravel-50 branch](https://github.com/UniSharp/laravel-filemanager/tree/laravel-50) of this package.
