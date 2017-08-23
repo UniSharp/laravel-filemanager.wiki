@@ -17,3 +17,6 @@
 
 * Method request() not work
   > Use [laravel-50 branch](https://github.com/UniSharp/laravel-filemanager/tree/laravel-50) of this package.
+
+* Invalid upload request
+  > Enable `exif` extension
