@@ -1,3 +1,5 @@
+Thanks @gwleuverink, pasted from #480.
+
 You can add a watermark using a combination of the ImageWasUploaded Event and the Image facade provided by intervention image.
 
 If you are not familiar with Laravel events I recommend you check out [the docs](https://laravel.com/docs/5.5/events) or [this video](https://laracasts.com/series/laravel-from-scratch-2017/episodes/32) first.
