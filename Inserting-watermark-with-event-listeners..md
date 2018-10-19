@@ -1,4 +1,4 @@
-Thanks @gwleuverink, pasted from #480.
+Thanks [gwleuverink](https://github.com/gwleuverink), pasted from [#480](https://github.com/UniSharp/laravel-filemanager/issues/480).
 
 ------
 
