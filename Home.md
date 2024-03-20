@@ -1,3 +1,7 @@
+Here are some of the frequent asked questions, more complicated questions can be found in sidebar.
+
+<br>
+
 ### Route or config not found after installation
 Run `php artisan route:clear` and `php artisan config:clear`.
 
